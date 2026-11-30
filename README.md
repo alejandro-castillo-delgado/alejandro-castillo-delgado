@@ -1,3 +1,4 @@
+
 # 👋 ¡Hola! Soy Alejandro Castillo Delgado
 
 ### 🚀 **Ingeniero Informático | Desarrollador Full-Stack & Docente**
@@ -10,6 +11,7 @@
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
   <img src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white" alt="Symfony"/>
   <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress"/>
+  <img src="https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify"/>
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white" alt="Android Studio"/>
 </p>
 
@@ -20,6 +22,7 @@
   - **Frontend moderno**: Next.js, React, Tailwind (aplicaciones rápidas y SEO-friendly).
   - **Mobile**: Apps híbridas con **React Native** y nativas con **Java/Android Studio**.
   - **Backend**: APIs REST con **Next.js, Node.js, Django/Python**, **Symfony** y soluciones en **PHP/WordPress**.
+  - **E-commerce**: Integraciones con **Shopify** y sincronización con apps móviles.
 - 🎓 **Docencia**: Comparto conocimientos como profesor universitario en programación web, Android y redes.
 - 🧠 **Actualmente explorando:** AppWrite, IA aplicada al desarrollo y seguridad de redes.
 
@@ -34,6 +37,10 @@
 **🌍 Ingeniero de Software | Himba Tours** *(2025 - 2026)*
 - Creación de soluciones web a medida sobre **WordPress** para el sector turístico.
 - Desarrollo de funcionalidades personalizadas y optimización de la experiencia de usuario.
+
+**🏢 Ingeniero de Software | OGBESA-Multiservices** *(2025 - 2026)*
+- Aporté soluciones **PHP** personalizadas para procesos internos y de negocio.
+- Creé la **App de venta de productos en React Native**, sincronizada con la página de **WordPress** y **Shopify** para la gestión de catálogo y pedidos.
 
 **🏢 Ingeniero de Software | Wateke Soluciones Tecnológicas** *(Jul 2023 - May 2025)*
 - Lideré el desarrollo del **ERP para WatekeTravel**, optimizando procesos de negocio centrales.
@@ -52,8 +59,15 @@
 
 ---
 
+## 🚧 **Proyectos actuales**
+- **Gestoria-Hol**: Desarrollo de soluciones web para gestión administrativa y asesoría.
+- **Meraki Casas**: Proyecto web enfocado en el sector inmobiliario y experiencia de usuario.
+
+---
+
 ## 🏆 **Logros clave**
 ✅ **ERP para WatekeTravel y OGBESA-MULTISERVICES**: Optimicé procesos centrales de negocio con soluciones personalizadas.
+✅ **App de venta OGBESA**: Creé una app en **React Native** sincronizada con **WordPress y Shopify** para la venta de productos.
 ✅ **WordPress a medida**: Desarrollé plugins desde cero y personalicé funcionalidades avanzadas (incluyendo soluciones para **Himba Tours**).
 ✅ **Seguridad de redes**: Implementé algoritmos de IA para detectar patrones sospechosos en tráfico de red.
 
@@ -81,8 +95,3 @@
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alejandro.castillo.delgado.97@gmail.com)
 
 ---
-
-### 🔍 **Cambios realizados en esta actualización:**
-1.  **Nueva experiencia**: Añadida **Himba Tours** (2025-2026) como Ingeniero de Software, destacando soluciones WordPress para el sector turístico.
-2.  **Logros**: Mencionada Himba Tours en el logro de "WordPress a medida" para dar coherencia.
-3.  **Orden cronológico**: Mantenido el orden descendente (más reciente primero), aunque MotorFlash e Himba Tours se solapan en fechas; los he colocado juntos al inicio por ser los más recientes.
